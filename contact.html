@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - American Power Cleaning</title>
+  <link rel="stylesheet" href="contact.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">🧹 American Power Cleaning</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html" class="active">Contact Us</a></li>
+      <li><a href="comment.html">Comments</a></li>
+    </ul>
+    <div class="theme-toggle">🌙</div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Get a Free Quote</h1>
+    <p>Schedule Your Cleaning Service Today</p>
+    <p>Fill out our online form to receive a free, no-obligation quote. Provide your cleaning needs, and we will respond with a customized plan and pricing.</p>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact-form">
+    <form id="quote-form">
+      <div class="input-group">
+        <input type="text" placeholder="First Name" required>
+        <input type="text" placeholder="Last Name" required>
+      </div>
+      <div class="input-group">
+        <input type="email" placeholder="Email" required>
+        <input type="tel" placeholder="Phone" required>
+      </div>
+      <div class="input-group">
+        <input type="text" placeholder="Full Address" required>
+        <input type="text" placeholder="City" required>
+      </div>
+      <div class="input-group">
+        <input type="text" placeholder="Zip Code" required>
+        <select name="services" required>
+          <option value="" disabled selected>Select Services</option>
+          <option>Power Washing</option>
+          <option>House Washing</option>
+          <option>Window Cleaning</option>
+          <option>Gutter Cleaning</option>
+          <option>Roof Washing</option>
+          <option>Sealing Hardscapes and Pavers</option>
+          <option>HOA Cleaning</option>
+          <option>Residential Building Cleaning</option>
+          <option>Commercial Building Cleaning</option>
+          <option>Gas Station Washing</option>
+          <option>Retail Storefront Cleaning</option>
+          <option>Construction Clean-Up</option>
+          <option>Fast Food Chain Cleaning</option>
+          <option>And Many More</option>
+        </select>
+      </div>
+      <div class="input-group file-upload">
+        <label for="photo">Upload Your Cleaning Area Photo</label>
+        <input type="file" id="photo" name="photo">
+      </div>
+      <div class="input-group">
+        <textarea placeholder="Comments & Message" required></textarea>
+      </div>
+      <div class="btn-group">
+        <button type="submit" class="cta-btn">Submit Your Form</button>
+        <span>Or</span>
+        <a href="tel:+19497952150" class="cta-btn phone-btn">949-795-2150</a>
+      </div>
+    </form>
+  </section>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/19497952150" target="_blank" class="whatsapp-btn">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+  <script src="contact.js"></script>
+</body>
+</html>
